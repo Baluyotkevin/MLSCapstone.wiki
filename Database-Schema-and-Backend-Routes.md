@@ -1,5 +1,7 @@
 # Database Schema
-![Screenshot 2023-06-12 at 3 55 29 PM](https://github.com/Baluyotkevin/MLSCapstone/assets/26803421/66209b39-9eca-4d32-bf50-82a4f3fb6a7a)
+
+![Screenshot 2023-06-12 at 4 33 22 PM](https://github.com/Baluyotkevin/MLSCapstone/assets/26803421/808f0c89-ce06-4f0a-98bf-018f42b39581)
+
 
 
 # Backend Routes
