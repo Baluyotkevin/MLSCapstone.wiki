@@ -23,8 +23,8 @@
 * All users can view the comments on a post.
 
 
-## 5. Loves
-* Logged in users can love or unlove a post.
+## 5. Loves/horrible
+* Logged in users can love/horrible or unlove/unhorrible a post based on category.
 
 ## 6. Favorites
 * Logged in users can favorite or unfavorite a post.
