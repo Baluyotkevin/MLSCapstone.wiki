@@ -20,10 +20,10 @@ All users can view the comments on a post.
 ## 4. Loves
 Logged in users can love or unlove a post.
 
-## 5. Following
-Logged in users can follow and unfollow other users.
-Logged in users can view their followers and who they follow.
-
 ## 6. Favorites
 Logged in users can favorite or unfavorite a post.
 Logged in users can view their favorites in a favorites page.
+
+## 5. Following
+Logged in users can follow and unfollow other users.
+Logged in users can view their followers and who they follow.
