@@ -10,20 +10,26 @@ Logged in users can post as anonymous or not.
 Logged in users can delete or edit their post.
 All users can view each others profile page and see their posts if not anonymous.
 
-## 3. Comments 
+## 3. Messaging
+Logged in users can message each other.
+Logged in users can delete or edit their messages.
+Only the two users messaging each other can see the messages.
+
+# Future Features
+
+## 4. Comments 
 Logged in users can comment on a post.
 Logged in users can delete or edit their comments.
 All users can view the comments on a post.
 
-# Future Features
 
-## 4. Loves
+## 5. Loves
 Logged in users can love or unlove a post.
 
 ## 6. Favorites
 Logged in users can favorite or unfavorite a post.
 Logged in users can view their favorites in a favorites page.
 
-## 5. Following
+## 7. Following
 Logged in users can follow and unfollow other users.
 Logged in users can view their followers and who they follow.
