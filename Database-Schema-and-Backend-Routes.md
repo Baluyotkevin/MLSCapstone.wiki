@@ -1,6 +1,6 @@
 # Database Schema
 
-![Screenshot 2023-06-12 at 4 33 22 PM](https://github.com/Baluyotkevin/MLSCapstone/assets/26803421/808f0c89-ce06-4f0a-98bf-018f42b39581)
+![Screenshot 2023-06-13 at 9 05 12 AM](https://github.com/Baluyotkevin/MLSCapstone/assets/26803421/c9c56c1d-0934-4993-8a17-d25faf25ec1e)
 
 
 
