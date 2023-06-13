@@ -39,6 +39,6 @@
 ## AWS Implementation
 * When submitting creating an account, users can upload a profile image files of approved file extensions.
 
-## IO.Socket
+## Socket.io
 * Users can be able to message each other
 
