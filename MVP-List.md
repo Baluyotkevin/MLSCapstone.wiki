@@ -33,3 +33,12 @@
 ## 7. Following
 * Logged in users can follow and unfollow other users.
 * Logged in users can view their followers and who they follow.
+
+# Bonus Features
+
+## AWS Implementation
+* When submitting creating an account, users can upload a profile image files of approved file extensions.
+
+## IO.Socket
+* Users can be able to message each other
+
