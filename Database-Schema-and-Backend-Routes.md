@@ -49,6 +49,18 @@
 * Creates a new comment for a specific post
 
 
+## Comments
+
+### GET /api/comments/
+* Gets all comments
+
+### PUT /api/comments/:id
+
+* Edits a comment
+### DELETE /api/comments/:id
+
+Deletes a comment
+
 ## Messaging 
 
 ### GET /api/messages/
@@ -64,13 +76,5 @@
 
 * Edits the information for one messages
 ### DELETE /api/messages/:id
-
-## Comments
-### PUT /api/comments/:id
-
-* Edits a comment
-### DELETE /api/comments/:id
-
-Deletes a comment
 
 
