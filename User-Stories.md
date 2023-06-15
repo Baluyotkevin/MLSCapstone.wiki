@@ -78,13 +78,13 @@
 
 # Messages
 
-## Create a Message
-* As a logged in user, I want to be able to create a message to another user.
-  * When I'm on the `/messages/all` page:
-    * I can message them and they can message me back
+## Create a comment
+* As a logged in user, I want to be able to create a comment on another user's post.
+  * When I'm on the `/post` page:
+    * I can comment on their post.
 
 # Read my Messages
-* As a logged in user, I want to be able to read my messages.
+* As a logged in user, I want to be able to read my comments.
   * When I'm on the `/messages/all` page:
     * I will be able to see all of my messages with each different user.
    
