@@ -10,18 +10,17 @@
 * Logged in users can delete or edit their post.
 * All users can view each others profile page and see their posts if not anonymous.
 
-## 3. Messaging
-* Logged in users can message each other.
-* Logged in users can delete or edit their messages.
-* Only the two users messaging each other can see the messages.
-
-# Future Features
-
-## 4. Comments 
+## 3. Comments 
 * Logged in users can comment on a post.
 * Logged in users can delete or edit their comments.
 * All users can view the comments on a post.
 
+# Future Features
+
+## 4. Messaging
+* Logged in users can message each other.
+* Logged in users can delete or edit their messages.
+* Only the two users messaging each other can see the messages.
 
 ## 5. Loves/horrible
 * Logged in users can love/horrible or unlove/unhorrible a post based on category.
