@@ -80,20 +80,20 @@
 
 ## Create a comment
 * As a logged in user, I want to be able to create a comment on another user's post.
-  * When I'm on the `/post` page:
+  * When I'm on the `/post/:postId` page:
     * I can comment on their post.
 
-# Read my Messages
+# Read my Comments
 * As a logged in user, I want to be able to read my comments.
-  * When I'm on the `/messages/all` page:
-    * I will be able to see all of my messages with each different user.
+  * When I'm on the `/comments/current` page:
+    * I will be able to see all of my comments with each different user.
    
 ## Update a Message
-* As a logged in user, I want to be able to update my messages.
-  * When I'm on the `/messages/:messageId` page:
+* As a logged in user, I want to be able to update my comments.
+  * When I'm on the `/comments/current` page:
     * I can click on a button to allow me to edit the message I want edited.
 
 ## Delete a Message
-* As a logged in user, I want to be able to delete my messages.
-  * When I'm on the `/messages/:messageId` page:
+* As a logged in user, I want to be able to delete my comments.
+  * When I'm on the `/comments/current` page:
     * I can click delete and a modal will appear so I can confirm my delete
