@@ -23,6 +23,9 @@
 * Signs a new user up
 ### POST /api/auth/login
 
+* Edits user Image, first name, and last name
+### PUT /api/auth/:id/current
+
 * Logs in a user
 ### DELETE /api/auth/
 
